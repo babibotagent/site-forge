@@ -1,0 +1,8 @@
+anthropic
+httpx
+beautifulsoup4
+colorthief
+python-dotenv
+jinja2
+Pillow
+rich
